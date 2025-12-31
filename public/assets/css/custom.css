@@ -1,0 +1,78 @@
+.theme-settings-menu ul li:first-child{
+                display:none;
+ }
+img.black-logo {
+    width: 200px;
+    height: auto;
+}
+button#light-dark-btn {
+    margin: 12px !important;
+}
+
+a.nav-link.popuplink {
+    font-size: 22px;
+    font-weight: 600;
+}
+.navbar-area.style-two.fixed-top.bg-white.shadow-sm.is-sticky {
+    display: block;
+}
+.navbar-area.style-two.fixed-top.bg-white.shadow-sm {
+    display: none;
+}
+.dev-agency-banner-content .h1 div span{
+    translate: none;rotate: none;scale: none;transform: translate(0px, -13px) !important; line-height: 144px;}
+i.ri-arrow-right-up-line {
+    margin-right: 20px;
+}
+.navbar-area .navbar .navbar-nav .nav-item .nav-link.popuplink{ 
+    position: relative;
+    color: var(--blackColor);
+    font-size: var(--fontSize);
+    transition: var(--transition);
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 25px;
+    padding-bottom: 25px;
+        font-weight: 400;
+}
+.sidemenu-area .socials {
+    position: absolute;
+    left: 45px;
+    bottom: 30%;
+}
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.trustedClientsSwiper .item {
+    background-color:none !important;
+}
+
+.icon img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+}
+.single-why-join-box .icon img {
+    width:auto;
+    height: auto;
+    object-fit: cover;
+}
+
+.works-process-list .icon img {
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+}
+.dev-agency-banner-content .h1 {
+    font-size: 85px;
+    margin-bottom: 80px;
+}
+.dev-agency-banner-content .h1 div span {
+    line-height: 105px;
+}
+
+
+
+
